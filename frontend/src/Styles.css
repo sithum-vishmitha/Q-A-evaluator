@@ -1,0 +1,36 @@
+.output {
+    margin-top: 20px;
+    font-family: monospace;
+   
+    display: inline-block;
+   
+
+}
+
+.caret {
+   
+    width: 5px;
+    position: relative;
+    margin-left: -1%;
+    margin-top: -7px;
+    height: 5px;
+    border-radius: 1rem;
+    background-color:currentColor;
+    animation: blink-caret 1s  infinite;
+
+    
+}
+
+@keyframes blink-caret {
+
+    from,
+    to {
+        transform : scale(0.5);
+    }
+
+    50% {
+        transform: scale(2.5);
+    }
+
+    
+}
